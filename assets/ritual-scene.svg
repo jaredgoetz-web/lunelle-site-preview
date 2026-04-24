@@ -1,0 +1,39 @@
+<svg width="900" height="720" viewBox="0 0 900 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="120" y1="40" x2="764" y2="676" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#FFF9F4"/>
+    <stop offset="1" stop-color="#EADAD3"/>
+  </linearGradient>
+  <linearGradient id="mirror" x1="450" y1="456" x2="450" y2="676" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#FFFFFF" stop-opacity="0.7"/>
+    <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.08"/>
+  </linearGradient>
+  <linearGradient id="b1" x1="300" y1="194" x2="300" y2="548" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#8E6870"/>
+    <stop offset="1" stop-color="#584950"/>
+  </linearGradient>
+  <linearGradient id="b2" x1="470" y1="170" x2="470" y2="524" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#ECE2D8"/>
+    <stop offset="1" stop-color="#CBBAB1"/>
+  </linearGradient>
+  <linearGradient id="b3" x1="632" y1="220" x2="632" y2="502" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#F0E1E6"/>
+    <stop offset="1" stop-color="#C6B2BB"/>
+  </linearGradient>
+</defs>
+<rect width="900" height="720" rx="44" fill="url(#bg)"/>
+<ellipse cx="692" cy="132" rx="154" ry="98" fill="#F5DBD2" fill-opacity="0.82"/>
+<rect x="102" y="474" width="696" height="126" rx="48" fill="url(#mirror)"/>
+<rect x="228" y="232" width="144" height="272" rx="40" fill="url(#b1)"/>
+<rect x="258" y="182" width="84" height="68" rx="22" fill="#EEE6E0"/>
+<rect x="244" y="306" width="112" height="112" rx="18" fill="#FFF8F4" fill-opacity="0.95"/>
+<rect x="394" y="212" width="152" height="292" rx="40" fill="url(#b2)"/>
+<rect x="430" y="158" width="80" height="72" rx="22" fill="#F3ECE7"/>
+<rect x="416" y="306" width="108" height="108" rx="18" fill="#FFFCFA" fill-opacity="0.96"/>
+<rect x="560" y="262" width="144" height="214" rx="40" fill="url(#b3)"/>
+<rect x="580" y="228" width="104" height="48" rx="20" fill="#F2E7EB"/>
+<rect x="582" y="318" width="100" height="82" rx="18" fill="#FFF9FC" fill-opacity="0.95"/>
+<text x="130" y="120" fill="#7A6069" font-family="Inter, Arial, sans-serif" font-size="18" letter-spacing="5">THE DAILY RITUAL</text>
+<text x="130" y="176" fill="#2F2930" font-family="Cormorant Garamond, Georgia, serif" font-size="64">A shelfie worth sharing</text>
+<text x="130" y="226" fill="#6F6764" font-family="Inter, Arial, sans-serif" font-size="24">Cleanser, serum, and cream styled like a modern beauty editorial.</text>
+</svg>

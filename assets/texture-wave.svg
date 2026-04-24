@@ -1,0 +1,31 @@
+<svg width="900" height="720" viewBox="0 0 900 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="bg" x1="86" y1="42" x2="804" y2="644" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#FEFAF7"/>
+    <stop offset="1" stop-color="#EEDDD8"/>
+  </linearGradient>
+  <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(686 164) rotate(139.485) scale(254 168)">
+    <stop stop-color="#F6D6CE"/>
+    <stop offset="1" stop-color="#F6D6CE" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(232 540) rotate(8.50283) scale(220 104)">
+    <stop stop-color="#C8B5BD" stop-opacity="0.56"/>
+    <stop offset="1" stop-color="#C8B5BD" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="900" height="720" rx="44" fill="url(#bg)"/>
+<ellipse cx="686" cy="164" rx="190" ry="126" fill="url(#glow1)"/>
+<ellipse cx="232" cy="540" rx="176" ry="80" fill="url(#glow2)"/>
+<path d="M148 518C204 458 314 456 382 508C446 556 520 558 578 504C644 444 730 444 790 504" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="16" stroke-linecap="round"/>
+<path d="M166 548C232 494 312 494 376 536C432 572 514 576 596 520C666 472 732 468 788 500" stroke="#DAB7AF" stroke-opacity="0.78" stroke-width="10" stroke-linecap="round"/>
+<g>
+  <circle cx="200" cy="190" r="58" fill="#F8EEE8"/>
+  <circle cx="318" cy="160" r="42" fill="#F1DBD4"/>
+  <circle cx="414" cy="218" r="34" fill="#D8C5CA" fill-opacity="0.72"/>
+  <circle cx="530" cy="148" r="28" fill="#F7EFE9"/>
+  <circle cx="598" cy="222" r="54" fill="#EDD5CE" fill-opacity="0.82"/>
+</g>
+<text x="112" y="112" fill="#7A6069" font-family="Inter, Arial, sans-serif" font-size="18" letter-spacing="5">SIGNATURE TEXTURE</text>
+<text x="112" y="170" fill="#2F2930" font-family="Cormorant Garamond, Georgia, serif" font-size="66">Pearl-cream hydration</text>
+<text x="112" y="224" fill="#6F6764" font-family="Inter, Arial, sans-serif" font-size="24">A glossy barrier cocoon with light-catching softness.</text>
+</svg>
